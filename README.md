@@ -20,7 +20,9 @@ Work through the books in the order shown in `OLD-TESTAMENT/` and `NEW-TESTAMENT
 
 ## Current study
 
-The official Day 1 report is [`DAILY-LOG/2026-12-14.md`](DAILY-LOG/2026-12-14.md). It records Genesis 1:1–19 as covered, with Genesis Chapter 1 still **In Progress**. The next reading is Genesis 1:20–23; no notes for that passage have been added.
+The tracker records **4 study sessions** and **35/35 quiz points**. Genesis 1:1–31 has been covered, but its final review quiz is still pending; Genesis 2:1–3 has also been covered. The next passage is **Genesis 2:4 onward**.
+
+Read [`PROGRESS.md`](PROGRESS.md) for book and chapter status, and [`DAILY-LOG/`](DAILY-LOG/) for the four dated study reports. Genesis Chapter 1 is not officially complete until its review is passed.
 
 ## Repository map
 
