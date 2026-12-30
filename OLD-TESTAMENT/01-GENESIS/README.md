@@ -2,46 +2,38 @@
 
 **Testament:** Old Testament  
 **Book Number:** 1  
-**Chapters:** 50  
+**Total Chapters:** 50  
 **Status:** In Progress
 
 ## About Genesis
 
 Genesis is the first book of the Bible.
 
-The name Genesis means "beginning" or "origin."
-
-It introduces:
-- The creation of the world.
-- The first human beings.
-- The Garden of Eden.
-- The entrance of sin into the world.
-- Noah and the great flood.
-- The Tower of Babel.
-- Abraham and God's covenant.
-- Isaac and Jacob.
-- Joseph and his family in Egypt.
+The name Genesis means beginning or origin.
 
 ## Chapter Progress
 
 | Chapter | Subject | Status |
 |---:|---|---|
-| 1 | Creation of the world | Review Pending |
-| 2 | Creation account and Garden of Eden | In Progress |
-| 3–50 | Future readings | Not Started |
+| 1 | Creation of the world | Completed |
+| 2 | The Garden of Eden and the first human family | Completed |
+| 3 | The serpent and the first disobedience | Not Started |
+| 4–50 | Future readings | Not Started |
 
 ## Chapter Files
 
 - [Chapter 1](chapter-01.md)
-- Chapter 2 — To be created as we study it.
-- Chapters 3–50 — To be created as we study them.
+- [Chapter 2](chapter-02.md)
 
 ## Current Study Position
 
-**Last covered:** Genesis 2:1–3  
-**Next task:** Review Genesis Chapter 1 and complete its review quiz.  
-**After review:** Continue with Genesis 2:4.
+**Last completed chapter:** Genesis 2  
+**Last passage:** Genesis 2:25  
+**Next passage:** Genesis 3:1
 
-## Study Rule
+## Study Record
 
-A chapter is marked complete only after all its passages have been covered and its required review has been completed.
+- Day 1–5: Genesis Chapter 1.
+- Day 6: Genesis Chapter 2.
+
+**Genesis Progress:** 2 of 50 chapters completed.
