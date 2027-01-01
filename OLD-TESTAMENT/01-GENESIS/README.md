@@ -2,38 +2,60 @@
 
 **Testament:** Old Testament  
 **Book Number:** 1  
-**Total Chapters:** 50  
+**Chapters:** 50  
 **Status:** In Progress
-
-## About Genesis
-
-Genesis is the first book of the Bible.
-
-The name Genesis means beginning or origin.
 
 ## Chapter Progress
 
-| Chapter | Subject | Status |
-|---:|---|---|
-| 1 | Creation of the world | Completed |
-| 2 | The Garden of Eden and the first human family | Completed |
-| 3 | The serpent and the first disobedience | Not Started |
-| 4–50 | Future readings | Not Started |
+| Chapter | Status |
+|---|---|
+| Genesis 1 | Completed |
+| Genesis 2 | Completed |
+| Genesis 3 | Completed |
+| Genesis 4–50 | Not started |
 
-## Chapter Files
+## Completed Chapters
 
-- [Chapter 1](chapter-01.md)
-- [Chapter 2](chapter-02.md)
+- [x] Chapter 1 — Creation
+- [x] Chapter 2 — The Garden of Eden
+- [x] Chapter 3 — The Serpent and the First Disobedience
 
-## Current Study Position
+## Current Position
 
-**Last completed chapter:** Genesis 2  
-**Last passage:** Genesis 2:25  
-**Next passage:** Genesis 3:1
+**Last completed:** Genesis 3:24  
+**Next passage:** Genesis 4:1  
+**Next topic:** Cain and Abel
 
-## Study Record
+## Study Rule
 
-- Day 1–5: Genesis Chapter 1.
-- Day 6: Genesis Chapter 2.
+Bible passages only. No quizzes or additional explanations unless requested.# Book of Genesis
 
-**Genesis Progress:** 2 of 50 chapters completed.
+**Testament:** Old Testament  
+**Book Number:** 1  
+**Chapters:** 50  
+**Status:** In Progress
+
+## Chapter Progress
+
+| Chapter | Status |
+|---|---|
+| Genesis 1 | Completed |
+| Genesis 2 | Completed |
+| Genesis 3 | Completed |
+| Genesis 4–50 | Not started |
+
+## Completed Chapters
+
+- [x] Chapter 1 — Creation
+- [x] Chapter 2 — The Garden of Eden
+- [x] Chapter 3 — The Serpent and the First Disobedience
+
+## Current Position
+
+**Last completed:** Genesis 3:24  
+**Next passage:** Genesis 4:1  
+**Next topic:** Cain and Abel
+
+## Study Rule
+
+Bible passages only. No quizzes or additional explanations unless requested.
