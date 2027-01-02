@@ -15,7 +15,7 @@
 | Old Testament books started | 1/46 |
 | New Testament books started | 0/27 |
 | Total books started | 1/73 |
-| Chapters completed | 3/1,334 |
+| Chapters completed | 4/1,334 |
 
 ## Genesis Progress
 
@@ -24,7 +24,8 @@
 | Genesis 1 | Completed |
 | Genesis 2 | Completed |
 | Genesis 3 | Completed |
-| Genesis 4 onward | Not started |
+| Genesis 4 | Completed |
+| Genesis 5–50 | Not started |
 
 ## Daily Study Record
 
@@ -37,10 +38,9 @@
 | Day 5 | 29 Dec 2026 | Genesis Chapter 1 review | Completed |
 | Day 6 | 30 Dec 2026 | Genesis 2:4–25 | Completed |
 | Day 7 | 1 Jan 2027 | Genesis 3:1–24 | Completed |
+| Day 8 | 2 Jan 2027 | Genesis 4:1–26 | Completed |
 
 ## Previous Quiz Records
-
-Quiz records from earlier study sessions:
 
 - Day 1: 17/17
 - Day 2: 4/4
@@ -48,14 +48,14 @@ Quiz records from earlier study sessions:
 - Day 4: 10/10
 - Day 5: 10/10
 
-**Updated study rule:** From Day 6 onward, Bible reading only. No quizzes or additional explanations unless requested.
+**Updated preference:** From Day 6 onward, Bible reading only. No quizzes or additional explanations unless requested.
 
 ## Current Study Position
 
-- **Last completed passage:** Genesis 3:24
-- **Completed chapters:** Genesis 1, 2 and 3
-- **Next reading:** Genesis 4:1
-- **Next topic:** Cain and Abel
+- **Last completed passage:** Genesis 4:26
+- **Completed chapters:** Genesis 1–4
+- **Next reading:** Genesis 5:1
+- **Next topic:** The descendants of Adam
 
 ## Study Guidelines
 
